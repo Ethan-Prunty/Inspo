@@ -5,7 +5,7 @@ Inspo is a free, minimal Android app for artists and creatives. Whenever you're 
 Inspo has only three controls: tap to reroll the prompt, double tap to open project on Github, and long-press on the current prompt to open a prefilled issue to add a new word.
 
 ## Contributing
-Contributions are welcome in the form of new words for prompts. These may be in the form of a PR to the prompts file (`app/assets/prompts.txt`), or an issue. There is a prefilled issue template for suggesting new words. There should be one word per line, no commas separating them. The criteria for a prompt are as follows:
+Contributions are welcome in the form of new words for prompts. These may be in the form of a PR to the prompts file (`app/src/main/assets/prompts.txt`), or an issue. There is a prefilled issue template for suggesting new words. There should be one word per line, no commas separating them. The criteria for a prompt are as follows:
 1. It should be exactly one word long.
 2. It should be clean/SFW.
 3. It should be vague enough to allow for artistic license.
