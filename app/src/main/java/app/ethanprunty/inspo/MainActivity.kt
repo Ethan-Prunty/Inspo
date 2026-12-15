@@ -57,7 +57,7 @@ fun DisplayPrompt() {
             .background(MaterialTheme.colorScheme.background)
             .combinedClickable(
                 onClick = { prompt = selectPromptRandomly(context) },
-                onLongClick = { uriHandler.openUri("https://github.com/Ethan-Prunty/Inspo/issues/new?template=word-suggestion.md") },
+                onLongClick = { uriHandler.openUri("https://github.com/Ethan-Prunty/Inspo/issues/new?template=1-suggest-words.yml") },
                 onDoubleClick = { uriHandler.openUri("https://github.com/Ethan-Prunty/Inspo") }),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,
