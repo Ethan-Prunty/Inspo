@@ -1,6 +1,6 @@
 name: Suggest word(s)
 description: Suggest a word or words to be added to the list of prompts.
-title: ""
+title: "Word Suggestion"
 
 body:
           
