@@ -1,0 +1,13 @@
+name: Suggest A Feature
+description: Suggest a feature to be added to Inspo
+title: "Feature Suggestion"
+
+body:
+          
+   - type: textarea
+     attributes:
+         label: Feature idea
+         description: What feature would you like to be added to the app?
+         placeholder: Outline your idea here.
+         
+         
