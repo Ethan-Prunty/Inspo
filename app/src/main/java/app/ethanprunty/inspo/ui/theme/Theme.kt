@@ -1,4 +1,4 @@
-@file:Suppress("SpellCheckingInspection", "SpellCheckingInspection")
+@file:Suppress("SpellCheckingInspection")
 
 package app.ethanprunty.inspo.ui.theme
 
