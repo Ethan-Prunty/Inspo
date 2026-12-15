@@ -1,0 +1,13 @@
+name: Report Bugs
+description: Reprt any bugs or errors you encounter.
+title: "Bug Report"
+
+body:
+          
+   - type: textarea
+     attributes:
+         label: Bug
+         description: What bug/error did you encounter?
+         placeholder: What happened? What did you expect to happen?
+         
+         
