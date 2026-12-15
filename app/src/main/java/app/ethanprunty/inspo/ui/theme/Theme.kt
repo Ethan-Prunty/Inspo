@@ -1,3 +1,5 @@
+@file:Suppress("SpellCheckingInspection", "SpellCheckingInspection")
+
 package app.ethanprunty.inspo.ui.theme
 
 import android.os.Build
