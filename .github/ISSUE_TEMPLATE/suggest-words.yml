@@ -1,0 +1,13 @@
+name: Suggest word(s)
+description: Suggest a word or words to be added to the list of prompts.
+title: ""
+
+body:
+          
+   - type: textarea
+     attributes:
+         label: Word suggestion
+         description: What word/words would you like to add to the list?
+         placeholder: Words go here. If you have more than one, enter them one per line, no commas.
+         
+         
