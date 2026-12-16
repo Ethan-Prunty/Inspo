@@ -105,14 +105,9 @@ fun selectPromptFromHash(context: Context): String {
 
 fun selectPromptRandomly(context: Context): String{
     val prompts = getPromptsListFromFile(context)
-    val numberOfPrompts = prompts.count()
+    val selectedIndex = randomNumberGenerator.nextInt(prompts.size)
 
-    var selectedIndex = randomNumberGenerator.nextInt()
-    if (selectedIndex < 0) {
-        selectedIndex *= -1
-    }
-
-    val selectedPrompt = prompts[(selectedIndex % numberOfPrompts)]
+    val selectedPrompt = prompts[selectedIndex]
 
     return selectedPrompt
 
