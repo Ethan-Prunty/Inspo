@@ -1,4 +1,5 @@
 # Inspo
+<img src="docs/screenshots/mainScreen.png" width="256" alt="The Inspo Homescreen">
 Inspo is a free, minimal Android app for artists and creatives. Whenever you're feeling stuck, or perhaps just want a fun prompt, you can open the app, and instantly have a one-word creative prompt. Inspo is minimal by design - the goal isn't for you to spend time in the app, but rather out if it, making art and doing the things that you love. It's also been coded completely by me; no code in this project was AI-generated (which explains why it's so bad (>_<)). It has only one screen, with two colors.
 
 ## Controls
