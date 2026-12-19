@@ -13,3 +13,6 @@ Contributions are welcome in the form of new words for prompts. These may be in 
 
 ## Philosophy
 Inspo is meant to be minimal and privacy-focused. It's completely offline, and doesn't collect your data. Fun fact: Inspo randomly selects the daily prompt by hashing the current date. So someone running the same version of the app will get the same prompt as you for that day. The random rerolls are seeded in a similar way, so everybody gets the same sequence of "random" prompts for that day.
+
+## Attribution
+The app icon was graciously provided by [iconmonstr](https://iconmonstr.com/).
